@@ -6,8 +6,6 @@ Desenvolvedor Front-end em formação, atualmente cursando **Análise e Desenvol
 - 🔭 Atualmente focado em aprofundar conhecimentos em: **Aplicações escaláveis com React + TypeScript**
 - ⚙️ Otimizando fluxos de trabalho com: **Automações avançadas em n8n**
 
----
-
 ### 🛠️ Tech Skills 🛠️
 
 <div align="left">
@@ -18,7 +16,6 @@ Desenvolvedor Front-end em formação, atualmente cursando **Análise e Desenvol
   <img src="https://shields.io" alt="React" />
   <img src="https://shields.io" alt="n8n" />
 </div>
----
 
 ### 📈 Estatísticas do GitHub 📈 
 
