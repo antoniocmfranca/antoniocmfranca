@@ -1,4 +1,4 @@
-# Olá, eu sou o A. Carlos Maia F. 👋
+# Olá, eu sou o A. Carlos Maia F. 
 
 Desenvolvedor Front-end em formação, atualmente cursando **Análise e Desenvolvimento de Sistemas**. Sou focado na criação de interfaces modernas, robustas e de alta performance utilizando **TypeScript** e **React.js**. Além do desenvolvimento visual, domino o **n8n** para automatizar fluxos de trabalho e integrar ecossistemas de forma inteligente.
 
@@ -8,7 +8,7 @@ Desenvolvedor Front-end em formação, atualmente cursando **Análise e Desenvol
 
 ---
 
-### 🛠️ Tecnologias & Ferramentas
+### 🛠️ Tech Skills 🛠️
 
 <div align="left">
   <img src="https://shields.io" alt="HTML5" />
@@ -20,7 +20,7 @@ Desenvolvedor Front-end em formação, atualmente cursando **Análise e Desenvol
 </div>
 ---
 
-### 📈 Estatísticas do GitHub
+### 📈 Estatísticas do GitHub 📈 
 
 <p align="left">
   <img src="https://vercel.app" alt="Estatísticas do GitHub" height="150" />
@@ -29,7 +29,7 @@ Desenvolvedor Front-end em formação, atualmente cursando **Análise e Desenvol
 
 ---
 
-### 🤝 Conecte-se Comigo
+### 🌐 Conecte-se Comigo 🌐
 
 [![LinkedIn](https://shields.io)](https://www.linkedin.com/in/a-carlos-maia-f-043aaa427/?isSelfProfile=true)
 [![E-mail](https://shields.io)](antonio.c.franca@aluno.senai.br)
