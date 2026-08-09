@@ -10,13 +10,14 @@ Desenvolvedor Front-end em formação, atualmente cursando **Análise e Desenvol
 
 ### 🛠️ Tecnologias & Ferramentas
 
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![JavaScript](https://shields.io)
-![TypeScript](https://shields.io)
-![React](https://shields.io)
-![n8n](https://shields.io)
-
+<div align="left">
+  <img src="https://shields.io" alt="HTML5" />
+  <img src="https://shields.io" alt="CSS3" />
+  <img src="https://shields.io" alt="JavaScript" />
+  <img src="https://shields.io" alt="TypeScript" />
+  <img src="https://shields.io" alt="React" />
+  <img src="https://shields.io" alt="n8n" />
+</div>
 ---
 
 ### 📈 Estatísticas do GitHub
